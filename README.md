@@ -1,6 +1,6 @@
 # Componentes Avançados com Tailwind + React
 
-## 🎯 Objetivos da Aula
+## 🎯 Objetivos
 
 - Criar componentes reutilizáveis e escaláveis com Tailwind + React
 - Implementar sistema de variants para componentes
